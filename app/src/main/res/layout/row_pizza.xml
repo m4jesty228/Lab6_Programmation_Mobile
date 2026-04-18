@@ -1,0 +1,47 @@
+<?xml version="1.0" encoding="utf-8"?>
+<RelativeLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="100dp"
+    android:padding="8dp"
+    android:background="#FFFFFF"
+    android:layout_marginBottom="4dp">
+
+    <ImageView
+        android:id="@+id/photoPizza"
+        android:layout_width="96dp"
+        android:layout_height="match_parent"
+        android:scaleType="centerCrop"
+        android:layout_alignParentStart="true" />
+
+    <TextView
+        android:id="@+id/nomPizza"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:layout_toRightOf="@id/photoPizza"
+        android:layout_marginStart="12dp"
+        android:layout_marginTop="8dp"
+        android:textStyle="bold"
+        android:textSize="15sp"
+        android:textColor="#1A1A1A" />
+
+    <TextView
+        android:id="@+id/metaPizza"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:layout_below="@id/nomPizza"
+        android:layout_toRightOf="@id/photoPizza"
+        android:layout_marginStart="12dp"
+        android:layout_marginTop="6dp"
+        android:textColor="#757575"
+        android:textSize="13sp" />
+
+    <ImageView
+        android:id="@+id/iconePartage"
+        android:layout_width="32dp"
+        android:layout_height="32dp"
+        android:layout_alignParentEnd="true"
+        android:layout_centerVertical="true"
+        android:src="@drawable/share"
+        android:padding="4dp" />
+
+</RelativeLayout>
